@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript</title>
+</head>
+<body>
+  <h1>JavaScript Concepts </h1>
+  <p>Open Console to view output</p>
+
+  <script>
+    console.log("===== VARIABLES =====");
+
+    var a = 10;
+    let b = 20;
+    const c = 30;
+
+    console.log("var a:", a);
+    console.log("let b:", b);
+    console.log("const c:", c);
+
+    console.log("\n===== HOISTING =====");
+
+    console.log(x); 
+    var x = 100;
+
+    let y = 200;
+
+    console.log("\n===== SCOPE =====");
+
+
+    var globalVar = "I am global";
+
+    function testScope() {
+     
+      var functionVar = "I am function scoped";
+      console.log(globalVar);
+      console.log(functionVar);
+
+      if (true) {
+        
+        let blockVar = "I am block scoped";
+        console.log(blockVar);
+      }
+
+    }
+
+    testScope();
+
+    console.log("\n===== PRIMITIVE DATA TYPES =====");
+
+    let num = 42;               
+    let str = "Hello";         
+    let isTrue = true;            
+    let notDefined;               
+    let emptyValue = null;        
+    let big = 12345678901234567890n; 
+    let sym = Symbol("id");       
+
+    console.log(typeof num, num);
+    console.log(typeof str, str);
+    console.log(typeof isTrue, isTrue);
+    console.log(typeof notDefined, notDefined);
+    console.log(typeof emptyValue, emptyValue); 
+    console.log(typeof big, big);
+    console.log(typeof sym, sym);
+
+    console.log("\n===== OPERATORS =====");
+
+  
+    console.log("Addition:", 10 + 5);
+    console.log("Subtraction:", 10 - 5);
+    console.log("Multiplication:", 10 * 5);
+    console.log("Division:", 10 / 5);
+    console.log("Modulus:", 10 % 3);
+
+
+    let m = 10;
+    m += 5;
+    console.log("Assignment (+=):", m);
+
+
+    console.log("== :", 5 == "5");
+    console.log("=== :", 5 === "5");
+    console.log("!= :", 5 != "5");
+    console.log("!== :", 5 !== "5");
+    console.log("> :", 10 > 5);
+
+    console.log("AND (&&):", true && false);
+    console.log("OR (||):", true || false);
+    console.log("NOT (!):", !true);
+
+    let age = 18;
+    let result = age >= 18 ? "Adult" : "Minor";
+    console.log("Ternary:", result);
+
+    console.log("\n===== TRUTHY & FALSY VALUES =====");
+
+    console.log(Boolean(false));
+    console.log(Boolean(0));
+    console.log(Boolean(""));
+    console.log(Boolean(null));
+    console.log(Boolean(undefined));
+    console.log(Boolean(NaN));
+
+    console.log(Boolean(true));
+    console.log(Boolean(1));
+    console.log(Boolean("Hello"));
+    console.log(Boolean([]));
+    console.log(Boolean({}));
+    console.log(Boolean("0"));
+
+  </script>
+</body>
+</html>
